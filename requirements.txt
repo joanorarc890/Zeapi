@@ -1,6 +1,11 @@
+# Web framework
 Flask==2.3.3
 Flask-CORS==4.0.0
-selenium==4.15.2
-webdriver-manager==4.0.1
-requests==2.31.0
 gunicorn==21.2.0
+
+# HTTP requests
+requests==2.31.0
+cloudscraper==1.2.71
+
+# Utilities
+uuid==1.30
